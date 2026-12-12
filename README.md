@@ -254,7 +254,7 @@ Swagger üzerinden tümü incelenebilir. Başlıca kaynaklar:
 
 ## 🎓 Kaynak
 
-Bu proje, Udemy'deki *ASP.NET Core API 8 Onion Architecture ile BookCar Projesi* eğitimi temel alınarak geliştirilmiştir.
+Bu proje, Udemy'deki *Asp.Net Core Api 8.0 Onion Architecture ile BookCar Projesi* eğitimi temel alınarak geliştirilmiştir.
 
 ---
 
